@@ -1,0 +1,5 @@
+# Copy to <project>/.asm-lsp.toml and adjust.
+# For Apple Silicon sources use "arm64"; for x86 targets use "x86-64".
+[default_config]
+assembler = "gas"
+instruction_set = "arm64"
